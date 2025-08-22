@@ -1,0 +1,6 @@
+PGHOST='ep-round-dew-ac0np6ym-pooler.sa-east-1.aws.neon.tech'
+PGDATABASE='BadPlay'
+PGUSER='neondb_owner'
+PGPASSWORD='npg_DM4QoW9TOhYX'
+PGSSLMODE='require'
+PGCHANNELBINDING='require'
